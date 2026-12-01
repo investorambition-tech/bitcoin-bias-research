@@ -90,7 +90,7 @@ REVERSE_LEARNING_STUDY/
 2. **SMT solvers**: cvc5 (22@8-bit, 12@12-bit, 6@16-bit) + z3
 3. **Neural distinguishers**: MLP (sklearn) on reduced-round SHA-256d
 4. **Causal cleaning**: IPW, Entropy Balancing, GREG, TMLE, CBPS
-5. **Cross-disciplinary**: seismology (ETAS/Omori), fractional (Hurst/MF-DFA), physics (RMT/EVT)
+5. **Cross-disciplinary**: seismology (ETAS/Omori, Gutenberg-Richter), fractional (Hurst/DFA/MF-DFA, p-adic, continued fractions), extreme-value theory (GPD). RMT and transfer entropy were considered but **not run** (documented in §5.16).
 6. **Forensics**: change-point detection, population fingerprinting, network health
 
 ---
