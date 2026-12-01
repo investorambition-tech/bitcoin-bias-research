@@ -18,9 +18,14 @@ python -m venv .venv
 # 2. Install dependencies
 pip install -r requirements.txt
 
-# 3. Run the full pipeline
+# 3. Fetch checksum-verified inputs (156 MB)
+powershell -File get_inputs.ps1
+
+# 4. Run the full pipeline
 powershell -File run_all.ps1
 ```
+
+> Exact sweeps (`src/03`) need an NVIDIA GPU + CUDA (`numba.cuda`); the rest runs on CPU. `run_all.ps1` is PowerShell and assumes Windows paths.
 
 > **Data:** a 781,824-row slim dataset is attached to the `v1.0.0` release, and every input needed to re-run the pipeline is in `btc-bias-repro-inputs-2009-2023.zip` (156 MB). Fetch it with `.\get_inputs.ps1` (checksum-verified), then run `.\run_all.ps1`. Details and checksums: `DATA.md` §6.
 
