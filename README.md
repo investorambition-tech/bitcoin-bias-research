@@ -72,7 +72,7 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 | RNG weakness? | **No** | 78 duplicates vs 71 expected |
 | Network advantage? | **No** | streakiness only |
 | Comprehensive cleaning? | **No shortcut** | bit7 0.420→0.437 (CI < 0.5) |
-| Forensics (change-points)? | **83 CPs** across 29 pools | publishable |
+| Forensics (change-points)? | **83 z>2 flags** across 29 pools; 0 consensus | candidate signal |
 
 ---
 
@@ -114,7 +114,7 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 
 Since no hash-level shortcut exists, the research opportunity is in **forensics**:
 
-1. **Change-point detection** — 83 CPs across 29 pools (firmware changes)
+1. **Change-point detection** — 83 z>2 flags across 29 pools (firmware/policy shifts); 0 consensus across PELT/Binseg/BottomUp, so these are candidates, not confirmed breaks
 2. **Population fingerprinting** — stable pool fingerprints (CV ≈ 0.06)
 3. **Network health monitoring** — nonce entropy shifts, pool takeovers
 

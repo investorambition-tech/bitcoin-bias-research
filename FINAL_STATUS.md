@@ -45,7 +45,7 @@
 | حد انتشار موحّد؟ | **4–6 جولات** | r=5 قالب-خاص (الزوج/الإشارة يتغيران)؛ r=6 عشوائي |
 | زمن solver يتنبأ بالكثافة؟ | **غير حاسم** | 14/45 sat؛ ارتباط 32 بت لا يصمد (MWU p=0.804) |
 | Neural distinguisher؟ | **r=4 perfect; r=5 0.64–0.84; r=6–8 ~0.57** | reduced-round only; not full-round break |
-| Pool attribution؟ | **6.8% (time) / 31.4% (random)** | baseline 24.2% / 28.5%؛ 83 change-points across 29 pools |
+| Pool attribution؟ | **6.8% (time) / 31.4% (random)** | baseline 24.2% / 28.5%؛ 83 إشارة (z>2) عبر 29 مجمّعًا |
 | تحليل متعدد التخصصات؟ | **لا edge** | H1–H6: CV 0.983، branching≈0، H_returns 0.49، ξ=0.122، p-adic 0.048، CF marginal |
 | هل تركيب pool/year يفسّر البصمات؟ | **لا** | bit7 0.420→0.437 (كل CIs <0.5)؛ low8=0 0.0077→0.0059؛ ضوابط prev_hash = 0.500 |
 | RNG ضعيف/reuse؟ | **لا** | 78 تكرارًا مقابل 71 متوقعًا |
@@ -123,7 +123,7 @@
 | `results/MINER_DECISION.json` | قرار المعدّن (solo vs pool) |
 | `results/FORENSICS_SUMMARY.json` | Forensics: attribution + change-points |
 | `results/FORENSICS_STABILITY.csv` | استقرار بصمات المجمّعات |
-| `results/FORENSICS_CHANGEPOINTS.csv` | 83 نقطة تغيير عبر 29 مجمّعًا |
+| `results/FORENSICS_CHANGEPOINTS.csv` | 83 إشارة (z>2) عبر 29 مجمّعًا — مرشحة، وليست مؤكدة |
 | `results/ADV_FORENSICS_CHANGEPOINTS.csv` | ruptures (consensus 0، z-score 83) |
 | `results/ADV_FORENSICS_WAVELET.csv` | 8 anomalies (pywt) |
 | `results/ADV_FORENSICS_CLUSTERS.csv` | 4 clusters (KMeans) |
