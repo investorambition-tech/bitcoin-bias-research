@@ -130,7 +130,7 @@ def sweep_kernel(mid, tail, offset, length, out):
     for j in range(tid, length, stride):
         nonce = uint32(offset + uint32(j))
         _hash_one(mid, tail, nonce, s, w)
-        q = s[0]
+        q = s[0]  # first 32 bits of SHA-256d (mining-relevant prefix; H0=0 for the real nonce)
         # BITS = (8,12,16,20,24,28,32): q < 2^(32-b)
         if q < uint32(1 << 24):
             cuda.atomic.add(out, 0, 1)

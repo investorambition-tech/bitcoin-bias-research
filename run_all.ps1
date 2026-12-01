@@ -1,4 +1,8 @@
 # Reproduce the study (PowerShell).
+# Mode A (default): replays the ANALYSIS on the shipped result CSVs/JSONs.
+#   It does NOT re-run the expensive GPU exact sweeps (2^32 x thousands of templates).
+#   Those are in run_sweeps.ps1 (optional; requires NVIDIA GPU + CUDA).
+# Mode B: run_sweeps.ps1 first, then this script.
 # Long GPU steps are marked; each exact sweep is checkpointed.
 
 $ErrorActionPreference = "Stop"

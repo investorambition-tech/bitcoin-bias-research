@@ -21,8 +21,11 @@ pip install -r requirements.txt
 # 3. Fetch checksum-verified inputs (156 MB)
 powershell -File get_inputs.ps1
 
-# 4. Run the full pipeline
+# 4. Run the analysis pipeline (replays shipped results)
 powershell -File run_all.ps1
+
+# (Optional) Re-run exhaustive GPU sweeps from scratch:
+# powershell -File run_sweeps.ps1
 ```
 
 > Exact sweeps (`src/03`) need an NVIDIA GPU + CUDA (`numba.cuda`); the rest runs on CPU. `run_all.ps1` is PowerShell and assumes Windows paths.
@@ -65,7 +68,7 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 
 | Question | Result | Evidence |
 |---|---|---|
-| 100× template density? | **No** | Max 4 wins vs 1 expected (Holm 1.0) |
+| 100× template density? | **No** | Max 6 wins (1,000-template closure; Holm 1.0) |
 | 24-bit mean deviation? | **No** | 255,580/256,000 = 0.9984 (p=0.406) |
 | Header bias? | **No** | p=0.954/0.367 |
 | Neural distinguisher? | r=4 perfect; r=5 0.64–0.84; r=6–8 ~0.57 | reduced-round only |
@@ -112,7 +115,7 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 
 ## The "Light" (Research Opportunity)
 
-Since no hash-level shortcut exists, the research opportunity is in **forensics**:
+Since no hash-level shortcut was found in the tested families, the research opportunity is in **forensics**:
 
 1. **Change-point detection** — 83 z>2 flags across 29 pools (firmware/policy shifts); 0 consensus across PELT/Binseg/BottomUp, so these are candidates, not confirmed breaks
 2. **Population fingerprinting** — stable pool fingerprints (CV ≈ 0.06)

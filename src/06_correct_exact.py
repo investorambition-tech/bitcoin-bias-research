@@ -41,7 +41,7 @@ def main() -> None:
     for b in BITS:
         exp = 2.0 ** (32 - b)
         obs = d[f"hits_{b}"].to_numpy(dtype=np.int64)
-        corr = obs - 1  # remove the known real nonce
+        corr = obs - 1  # remove the known real nonce (guaranteed hit: its H0=0)
         p = np.array([float(poisson.sf(int(x) - 1, exp)) if x > 0 else 1.0 for x in corr])
         adj = holm(p)
         for i, h in enumerate(d["height"].to_numpy()):

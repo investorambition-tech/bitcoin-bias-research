@@ -42,7 +42,7 @@ def bit_kernel(mid, tail, offset, length, ones, mod16, total):
     for j in range(tid, length, stride):
         nonce = uint32(offset + uint32(j))
         sw._hash_one(mid, tail, nonce, s, w)
-        q = sw._bswap(s[7])
+        q = sw._bswap(s[7])  # trailing word (complementary view); NOT the mining prefix (see 03)
         if q < uint32(1 << 16):
             cuda.atomic.add(total, 0, 1)
             cuda.atomic.add(mod16, nonce & uint32(15), 1)

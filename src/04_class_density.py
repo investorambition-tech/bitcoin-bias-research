@@ -44,7 +44,7 @@ def class_kernel(mid, tail, offset, length, low16, high16, low20, high20):
     for j in range(tid, length, stride):
         nonce = uint32(offset + uint32(j))
         sw._hash_one(mid, tail, nonce, s, w)
-        q = sw._bswap(s[7])
+        q = sw._bswap(s[7])  # trailing word (complementary view); NOT the mining prefix (see 03)
         lo = uint32(nonce & uint32(0xFF))
         hi = uint32(nonce >> 24)
         if q < uint32(1 << 16):

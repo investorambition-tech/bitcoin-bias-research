@@ -9,7 +9,7 @@
 
 - **بصمات المجمّعات (population-level) مستقرة**: bit7 CV ≈ 0.06 لـ bitfury (69 شهرًا).
 - **التصنيف على مستوى الكتلة (per-block) ضعيف**: 31.4% vs 28.5% baseline (lift 1.10×) في split عشوائي؛ **6.8% vs 24.2%** في split زمني (فشل).
-- **83 نقطة تغيير (change-points)** عبر 29 مجمّعًا → **كشف تغييرات firmware/سياسة**.
+- **83 نقطة تغيير (change-points)** عبر 29 مجمّعًا → متسق مع تغييرات firmware/سياسة (ارتباط، لا إثبات سببي).
 - **الفرصة البحثية:** change-point detection + population fingerprinting، وليس per-block attribution.
 
 ---
@@ -117,10 +117,10 @@ version_rolling هو **السمة الأقوى** (لكن ضعيفة).
 
 ### 4.1 Change-point detection (الفرصة 1)
 
-**83 change-points across 29 pools** — this is the real forensic signal:
-- Detect firmware updates (e.g., bitfury's bit7 shift).
-- Detect pool mergers/acquisitions (e.g., btcguild → antpool).
-- Detect scan-policy changes (e.g., version rolling adoption).
+**83 change-points across 29 pools** — candidate forensic signal (consistent with, not proof of):
+- Consistent with firmware updates (e.g., bitfury's bit7 shift).
+- Consistent with pool mergers/acquisitions (e.g., btcguild → antpool).
+- Consistent with scan-policy changes (e.g., version rolling adoption).
 
 **Publication angle:** "Detecting miner firmware changes via nonce fingerprints."
 
