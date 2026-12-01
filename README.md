@@ -76,6 +76,14 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 
 ---
 
+## Scope and Limitations
+
+- **Bit thresholds are not network difficulty.** The 8–32-bit targets are partial-prefix tests used to measure nonce density; Bitcoin's network predicate is orders of magnitude harder. A bias at these levels would be necessary but not sufficient for a mining shortcut — and none was found.
+- **The 2023–2026 holdout is sealed.** All results use 781,824 headers (2009 → 2023-03-21). The full header file contains 977,281 headers (→ 2026), but blocks ≥ 781,824 were never analyzed.
+- **A negative result is not a proof of impossibility.** It bounds the effect size within the tested families, thresholds, and sample size; it does not rule out a future shortcut.
+
+---
+
 ## Reports
 
 | Report | Content |
