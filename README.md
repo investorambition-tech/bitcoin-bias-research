@@ -128,7 +128,7 @@ If you use this work, please cite:
 
 ```
 Reverse Learning Study: Bitcoin Nonce Bias Analysis (2026)
-https://github.com/[your-username]/bitcoin-bias-research
+https://github.com/investorambition-tech/bitcoin-bias-research
 ```
 
 ---
