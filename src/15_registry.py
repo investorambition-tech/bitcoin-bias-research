@@ -8,8 +8,8 @@ import sqlite3
 from datetime import datetime, timezone
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 SOURCES = {
     "solver_density": OUT / "SOLVER_DENSITY_SUMMARY.json",

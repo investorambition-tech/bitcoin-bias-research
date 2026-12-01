@@ -16,8 +16,8 @@ import numpy as np
 import pandas as pd
 from scipy.stats import norm
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 LIN_PATH = STUDY / "src" / "16_linear_reduced.py"
 

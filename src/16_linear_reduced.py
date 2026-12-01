@@ -17,8 +17,8 @@ import numpy as np
 import pandas as pd
 from numba import cuda, uint32
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 RC_PATH = STUDY / "src" / "13_round_contribution.py"
 

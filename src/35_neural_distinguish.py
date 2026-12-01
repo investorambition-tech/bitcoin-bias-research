@@ -21,8 +21,8 @@ from sklearn.model_selection import train_test_split
 from sklearn.neural_network import MLPClassifier
 from sklearn.linear_model import LogisticRegression
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 
 spec = importlib.util.spec_from_file_location("lin", STUDY / "src" / "16_linear_reduced.py")

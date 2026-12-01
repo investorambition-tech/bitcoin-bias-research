@@ -8,8 +8,8 @@ import numpy as np
 import pandas as pd
 from scipy.stats import binomtest, norm
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 OUT.mkdir(parents=True, exist_ok=True)
 SPLIT_HEIGHT = 586368

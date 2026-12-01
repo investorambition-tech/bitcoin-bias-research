@@ -9,8 +9,8 @@ from pathlib import Path
 import pandas as pd
 import requests
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 
 BATCHES = [(480000 + i * 22000, 480000 + i * 22000 + 19) for i in range(15)]

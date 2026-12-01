@@ -21,8 +21,8 @@ import pandas as pd
 from numba import cuda, uint32
 from scipy.stats import poisson
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 BIN = ROOT / "data" / "verified" / "headers_verified.bin"
 BITS = (8, 12, 16, 20, 24, 28, 32)

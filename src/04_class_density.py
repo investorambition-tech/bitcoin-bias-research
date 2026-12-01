@@ -20,8 +20,8 @@ import pandas as pd
 from numba import cuda, uint32
 from scipy.stats import poisson
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 SWEEP = STUDY / "src" / "03_exact_sweep.py"
 

@@ -14,8 +14,8 @@ import numpy as np
 import pandas as pd
 from scipy.stats import poisson
 
-ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "REVERSE_LEARNING_STUDY" / "results"
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "results"
 BITS = (8, 12, 16, 20, 24, 28, 32)
 
 

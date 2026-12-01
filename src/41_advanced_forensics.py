@@ -18,8 +18,8 @@ import ruptures as rpt
 from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 FRAME = OUT / "clean2_frame.parquet"
 

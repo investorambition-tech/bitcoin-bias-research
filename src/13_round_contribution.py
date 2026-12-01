@@ -29,8 +29,8 @@ from numba import cuda, uint32, uint64
 from scipy.stats import spearmanr
 from sklearn.metrics import roc_auc_score
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 SWEEP = STUDY / "src" / "03_exact_sweep.py"
 

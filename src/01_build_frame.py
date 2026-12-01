@@ -8,8 +8,8 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
-OUT = ROOT / "REVERSE_LEARNING_STUDY" / "results"
+ROOT = Path(__file__).resolve().parents[1]
+OUT = ROOT / "results"
 OUT.mkdir(parents=True, exist_ok=True)
 
 TRAIN = ROOT / "data" / "processed" / "BIAS_CONTROL_V1" / "TRAIN_BIAS_CONTROLLED.parquet"

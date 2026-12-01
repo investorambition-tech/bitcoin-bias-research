@@ -30,8 +30,8 @@ from scipy import stats
 from scipy.signal import periodogram
 from scipy.stats import chi2, genpareto, kstest
 
-ROOT = Path(__file__).resolve().parents[2]
-STUDY = ROOT / "REVERSE_LEARNING_STUDY"
+ROOT = Path(__file__).resolve().parents[1]
+STUDY = ROOT
 OUT = STUDY / "results"
 FRAME = OUT / "clean2_frame.parquet"
 
