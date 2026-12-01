@@ -22,7 +22,7 @@ pip install -r requirements.txt
 powershell -File run_all.ps1
 ```
 
-> **Note:** Data files (`*.parquet`) are not included due to size. Run `01_build_frame.py` first to generate them from Bitcoin block data. See `run_all.ps1` for the full pipeline.
+> **Data:** a 781,824-row slim dataset is attached to the `v1.0.0` release, and every input needed to re-run the pipeline is in `btc-bias-repro-inputs-2009-2023.zip` (156 MB). Fetch it with `.\get_inputs.ps1` (checksum-verified), then run `.\run_all.ps1`. Details and checksums: `DATA.md` §6.
 
 ---
 
@@ -41,14 +41,16 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 ## Study Structure
 
 ```
-REVERSE_LEARNING_STUDY/
+.                         # repository root
 ├── src/                    # 43 analysis scripts
 ├── results/                # CSV/JSON outputs (parquet files excluded)
 ├── REPORTS/                # 15 reports (8 main + supporting notes)
 ├── PREREGISTRATION.md      # Pre-registered hypotheses
 ├── FINAL_STATUS.md         # Final status summary
+├── DATA.md                 # Dataset dictionary + input instructions
 ├── DATA_MANIFEST.md        # SHA256 manifest
 ├── run_all.ps1             # Full reproduction script
+├── get_inputs.ps1          # Downloads checksum-verified reproduction inputs
 └── requirements.txt        # Python dependencies
 ```
 
@@ -110,7 +112,7 @@ Since no hash-level shortcut exists, the research opportunity is in **forensics*
 ## Requirements
 
 - Python 3.10+
-- numpy, pandas, scipy, scikit-learn, statsmodels, networkx, pywt, ruptures
+- numpy, pandas, scipy, scikit-learn, statsmodels, pywt, ruptures
 - See `requirements.txt` for full list
 - ~5 hours for full pipeline (GPU recommended for exact sweeps)
 

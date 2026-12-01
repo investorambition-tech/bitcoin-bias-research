@@ -303,13 +303,13 @@ P(nonce) = P(المعدّن يجرّب nonce) × P(الهاش ينجح | nonce)
 ```powershell
 cd .
 $py = ".\.venv\Scripts\python.exe"
-& $py REVERSE_LEARNING_STUDY\src\01_build_frame.py
-& $py REVERSE_LEARNING_STUDY\src\02_nonce_scan.py
-& $py REVERSE_LEARNING_STUDY\src\03_exact_sweep.py --per-year 4
-& $py REVERSE_LEARNING_STUDY\src\04_class_density.py --headers 8
-& $py REVERSE_LEARNING_STUDY\src\05_bit_density.py --headers 4
-& $py REVERSE_LEARNING_STUDY\src\04_temporal.py
-& $py REVERSE_LEARNING_STUDY\src\05_pool_ml.py
+& $py src\01_build_frame.py
+& $py src\02_nonce_scan.py
+& $py src\03_exact_sweep.py --per-year 4
+& $py src\04_class_density.py --headers 8
+& $py src\05_bit_density.py --headers 4
+& $py src\04_temporal.py
+& $py src\05_pool_ml.py
 ```
 
 **المرجع النهائي:** هذا التقرير، وليس أي رقم منفرد. النتيجة السلبية الموثقة علميًا هي أيضًا نتيجة.

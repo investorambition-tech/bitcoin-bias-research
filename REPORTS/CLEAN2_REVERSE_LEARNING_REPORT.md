@@ -3,7 +3,7 @@
 > **الورقة العلمية الكاملة:** `REPORTS/PAPER_REVERSE_LEARNING.md` (abstract, related work, methods, results, limitations, references). هذا التقرير تفصيلي مساند.
 
 **التاريخ:** 27 نوفمبر 2026
-**المجلد:** `REVERSE_LEARNING_STUDY/`
+**المجلد:** `/` (جذر المستودع)
 **التغيير الأساسي:** التحليل الأساسي الآن على **البيانات المنقّاة مرتين** `DATA_DEBIAS_V2_STAGE_BF` (`DISCOVERY_AUDITED` + `VALIDATION_AUDITED`، وزن `selected_descriptive_weight`، cap=8، cross-fitted). `BIAS_CONTROL_V1` صار مرحلة وسيطة للمقارنة.
 
 ---

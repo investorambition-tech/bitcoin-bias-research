@@ -585,17 +585,17 @@ P(nonce) ∝ P(scan order) × P(hash succeeds | nonce)
 ```powershell
 cd .
 $py = ".\.venv\Scripts\python.exe"
-& $py REVERSE_LEARNING_STUDY\src\01_build_frame.py
-& $py REVERSE_LEARNING_STUDY\src\07_clean_frame.py
-& $py REVERSE_LEARNING_STUDY\src\11_build_clean2_frame.py
-& $py REVERSE_LEARNING_STUDY\src\08_clean_nonce_scan.py --frame clean2_frame.parquet --weight CleanWeight --tag CLEAN2_NONCE_SCAN.csv
-& $py REVERSE_LEARNING_STUDY\src\03_exact_sweep.py --per-year 1 --frame clean2_frame.parquet --tag EXACT_SWEEP_CLEAN2.csv
-& $py REVERSE_LEARNING_STUDY\src\06_correct_exact.py --input EXACT_SWEEP_CLEAN2.csv --output EXACT_SWEEP_CLEAN2_CORRECTED.csv
-& $py REVERSE_LEARNING_STUDY\src\04_class_density.py --frame clean2_frame.parquet --headers 8
-& $py REVERSE_LEARNING_STUDY\src\05_bit_density.py --frame clean2_frame.parquet --headers 4
-& $py REVERSE_LEARNING_STUDY\src\09_clean_ml.py --frame clean2_frame.parquet --weight CleanWeight --tag CLEAN2_ML_RESULTS.json
-& $py REVERSE_LEARNING_STUDY\src\13_round_contribution.py --nonces 1048576 --headers 3
-& $py REVERSE_LEARNING_STUDY\src\14_rule_search.py --nonces 262144 --perms 100
-& $py REVERSE_LEARNING_STUDY\src\12_gap_tests.py
-& $py REVERSE_LEARNING_STUDY\src\15_registry.py
+& $py src\01_build_frame.py
+& $py src\07_clean_frame.py
+& $py src\11_build_clean2_frame.py
+& $py src\08_clean_nonce_scan.py --frame clean2_frame.parquet --weight CleanWeight --tag CLEAN2_NONCE_SCAN.csv
+& $py src\03_exact_sweep.py --per-year 1 --frame clean2_frame.parquet --tag EXACT_SWEEP_CLEAN2.csv
+& $py src\06_correct_exact.py --input EXACT_SWEEP_CLEAN2.csv --output EXACT_SWEEP_CLEAN2_CORRECTED.csv
+& $py src\04_class_density.py --frame clean2_frame.parquet --headers 8
+& $py src\05_bit_density.py --frame clean2_frame.parquet --headers 4
+& $py src\09_clean_ml.py --frame clean2_frame.parquet --weight CleanWeight --tag CLEAN2_ML_RESULTS.json
+& $py src\13_round_contribution.py --nonces 1048576 --headers 3
+& $py src\14_rule_search.py --nonces 262144 --perms 100
+& $py src\12_gap_tests.py
+& $py src\15_registry.py
 ```
