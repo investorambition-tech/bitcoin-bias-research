@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this software or its results, please cite it as below."
+title: "Reverse Learning Study: Bitcoin Nonce Bias Analysis"
+abstract: >-
+  An exhaustive empirical study of the Bitcoin nonce space: 1,643 full 2^32
+  sweeps (7.06 trillion hashes), 16.53 trillion hashes of total compute,
+  781,824 block headers (2009-2023) with a sealed 2023-2026 holdout, causal
+  cleaning, cross-disciplinary tests, and nonce-fingerprint forensics.
+  Main finding: no exploitable SHA-256d bias at the tested scale (8-32 bits);
+  observed patterns are scan-policy artifacts, not cryptographic weaknesses.
+type: software
+authors:
+  - family-names: "ALSHAHEEN"
+    alias: "investorambition-tech"
+    website: "https://github.com/investorambition-tech"
+repository-code: "https://github.com/investorambition-tech/bitcoin-bias-research"
+url: "https://github.com/investorambition-tech/bitcoin-bias-research"
+license: MIT
+keywords:
+  - bitcoin
+  - nonce
+  - sha256
+  - mining
+  - forensics
+  - statistics
+version: "1.0.0"
+date-released: "2026-12-01"
