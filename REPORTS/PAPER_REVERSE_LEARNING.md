@@ -537,6 +537,17 @@ P(nonce) ∝ P(scan order) × P(hash succeeds | nonce)
 
 ---
 
+## 9. توفر البيانات والشيفرة
+
+- **المستودع:** https://github.com/investorambition-tech/bitcoin-bias-research (رخصة MIT).
+- **بيانات nonce النحيفة:** 781,824 صفًا × 6 أعمدة، بصيغتي Parquet وCSV.GZ، مرفقة بالإصدار `v1.0.0`.
+- **مدخلات إعادة التشغيل:** `btc-bias-repro-inputs-2009-2023.zip` (156.4 MB) عبر `get_inputs.ps1`، مع تحقق SHA-256.
+- **التحقق:** من نسخة جديدة، `01 → 07 → 11` تعيد إنتاج `clean2_frame.parquet` مطابقًا بايتًا ببايت (SHA-256: `ed4376f6…15fcad3`، 781,824 صفًا).
+- **الـholdout:** كل كتلة ≥ 781,824 (2023-03-21 → 2026) غير مشمولة في أي أصل منشور.
+- لا تحتوي البيانات المنشورة أي معلومات شخصية.
+
+---
+
 ## References
 
 1. `luannzin/bmrl` — Bitcoin Mining Research Lab, GitHub, Nov 2026. https://github.com/luannzin/bmrl
