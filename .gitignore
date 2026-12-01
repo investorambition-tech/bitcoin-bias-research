@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+*.egg-info/
+
+# Large data files (regenerate via run_all.ps1)
+*.parquet
+*.sqlite
+*.sqlite-journal
+
+# CrypTool (separate)
+CrypTool/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+
+# Temporary
+*.tmp
+_run*.out
+_run*.py

@@ -1,0 +1,38 @@
+{
+  "templates": 45,
+  "sat": 14,
+  "timeout": 31,
+  "timeout_ms": 20000,
+  "rounds": 5,
+  "bits": 16,
+  "spearman_time_hits_24": {
+    "rho": 0.39073228497959717,
+    "p": 0.16717410628961116,
+    "n": 14
+  },
+  "mwu_sat_vs_timeout_hits_24": {
+    "p": 0.16187169959442238,
+    "median_sat": 247.0,
+    "median_timeout": 259.0
+  },
+  "spearman_time_hits_28": {
+    "rho": 0.03761144790791954,
+    "p": 0.8984242783285894,
+    "n": 14
+  },
+  "mwu_sat_vs_timeout_hits_28": {
+    "p": 0.44529866823718645,
+    "median_sat": 16.0,
+    "median_timeout": 17.0
+  },
+  "spearman_time_hits_32": {
+    "rho": 0.6567282403518319,
+    "p": 0.010728578923547394,
+    "n": 14
+  },
+  "mwu_sat_vs_timeout_hits_32": {
+    "p": 0.8039260131197908,
+    "median_sat": 1.5,
+    "median_timeout": 2.0
+  }
+}

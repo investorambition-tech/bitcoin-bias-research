@@ -1,0 +1,667 @@
+{
+  "estimand": "E_target[Y] with equal mass per non-empty pool x year cell",
+  "methods": [
+    "unweighted",
+    "ipw_cell",
+    "entropy_balance",
+    "greg",
+    "tmle",
+    "cbps_ate"
+  ],
+  "scope": "composition debiasing only; exact 2^32 enumeration remains gold standard",
+  "weights": {
+    "ipw_max": 4030.020618556701,
+    "ipw_ess": 11666.881075027584,
+    "eb_max": 38.571128362451375,
+    "eb_ess": 241852.04648055905,
+    "eb_converged": true,
+    "eb_max_balance_error": 8.110911635585139e-06
+  },
+  "estimates": [
+    {
+      "outcome": "bit7",
+      "estimator": "unweighted",
+      "estimate": 0.42011501309757693,
+      "boot_se": 0.011682780333008649,
+      "ci_lo": 0.39348246194238096,
+      "ci_hi": 0.4407770397565377,
+      "n": 781824
+    },
+    {
+      "outcome": "bit7",
+      "estimator": "ipw_cell",
+      "estimate": 0.42656228934755835,
+      "boot_se": 0.007717596418117704,
+      "ci_lo": 0.4123162778362274,
+      "ci_hi": 0.44182816633975275,
+      "n": 781824
+    },
+    {
+      "outcome": "bit7",
+      "estimator": "entropy_balance",
+      "estimate": 0.4365305891167469,
+      "boot_se": 0.006989539518756338,
+      "ci_lo": 0.42274086333889693,
+      "ci_hi": 0.4500574132344935,
+      "n": 781824
+    },
+    {
+      "outcome": "bit7",
+      "estimator": "greg",
+      "estimate": 0.4369440191782943,
+      "boot_se": 0.011751262609418861,
+      "ci_lo": 0.4104948213823696,
+      "ci_hi": 0.4570393308897421,
+      "n": 781824
+    },
+    {
+      "outcome": "bit7",
+      "estimator": "tmle",
+      "estimate": 0.4265622893475561,
+      "boot_se": 0.005237883072329527,
+      "ci_lo": 0.41596410411276313,
+      "ci_hi": 0.4356249180782219,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "unweighted",
+      "estimate": 0.007729361083824492,
+      "boot_se": 0.0008212198067323929,
+      "ci_lo": 0.005863645596730552,
+      "ci_hi": 0.009165751467407533,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "ipw_cell",
+      "estimate": 0.0054027905365658605,
+      "boot_se": 0.00034036081553690125,
+      "ci_lo": 0.0047949631188372935,
+      "ci_hi": 0.006092477681480938,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "entropy_balance",
+      "estimate": 0.005924275060418508,
+      "boot_se": 0.0003315079488703359,
+      "ci_lo": 0.005356108510282351,
+      "ci_hi": 0.006622271717001807,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "greg",
+      "estimate": 0.005994052866769024,
+      "boot_se": 0.0008767544891395038,
+      "ci_lo": 0.00416569832254271,
+      "ci_hi": 0.007494352829054519,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "tmle",
+      "estimate": 0.005402790536565857,
+      "boot_se": 0.00014195304241288337,
+      "ci_lo": 0.005146569266988123,
+      "ci_hi": 0.005713323066394008,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "unweighted",
+      "estimate": 0.05151798870333988,
+      "boot_se": 0.0055959929680451555,
+      "ci_lo": 0.03929250612253607,
+      "ci_hi": 0.0615054467659199,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "ipw_cell",
+      "estimate": 0.0395838949620301,
+      "boot_se": 0.0016024943506979827,
+      "ci_lo": 0.036707450211668304,
+      "ci_hi": 0.042788002490309104,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "entropy_balance",
+      "estimate": 0.03949379430794225,
+      "boot_se": 0.0015122109673434629,
+      "ci_lo": 0.03704487594107392,
+      "ci_hi": 0.042682820792511844,
+      "n": 781824
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "greg",
+      "estimate": 0.03949800509419879,
+      "boot_se": 0.005674006583114718,
+      "ci_lo": 0.027916023400352756,
+      "ci_hi": 0.05012902764533048,
+      "n": 781824
+    },
+    {
+      "outcome": "version_rolling",
+      "estimator": "unweighted",
+      "estimate": 0.20427871234446626,
+      "boot_se": 0.03754062384350939,
+      "ci_lo": 0.13886338647553745,
+      "ci_hi": 0.2802779362315199,
+      "n": 781824
+    },
+    {
+      "outcome": "version_rolling",
+      "estimator": "ipw_cell",
+      "estimate": 0.25938129545556576,
+      "boot_se": 0.02303722480511249,
+      "ci_lo": 0.21865975426858053,
+      "ci_hi": 0.3080769730730504,
+      "n": 781824
+    },
+    {
+      "outcome": "version_rolling",
+      "estimator": "entropy_balance",
+      "estimate": 0.2593816591567999,
+      "boot_se": 0.02894849586575739,
+      "ci_lo": 0.20495949445469022,
+      "ci_hi": 0.31959004628727455,
+      "n": 781824
+    },
+    {
+      "outcome": "version_rolling",
+      "estimator": "greg",
+      "estimate": 0.25938129545557,
+      "boot_se": 0.036739976564258224,
+      "ci_lo": 0.1925361697719741,
+      "ci_hi": 0.340305119143182,
+      "n": 781824
+    },
+    {
+      "outcome": "version_rolling",
+      "estimator": "tmle",
+      "estimate": 0.25938129545556576,
+      "boot_se": 0.023998990856830257,
+      "ci_lo": 0.21165799790354317,
+      "ci_hi": 0.3087577223426254,
+      "n": 781824
+    },
+    {
+      "outcome": "bit0",
+      "estimator": "unweighted",
+      "estimate": 0.47398007735756387,
+      "boot_se": 0.0038598327065389967,
+      "ci_lo": 0.46529198410380757,
+      "ci_hi": 0.4800873776267673,
+      "n": 781824
+    },
+    {
+      "outcome": "bit0",
+      "estimator": "ipw_cell",
+      "estimate": 0.4742116775600103,
+      "boot_se": 0.005706541888851931,
+      "ci_lo": 0.46347045376421564,
+      "ci_hi": 0.48532553686400376,
+      "n": 781824
+    },
+    {
+      "outcome": "bit0",
+      "estimator": "entropy_balance",
+      "estimate": 0.46681135780024735,
+      "boot_se": 0.0041850709750479755,
+      "ci_lo": 0.4579472122711997,
+      "ci_hi": 0.4746768602996122,
+      "n": 781824
+    },
+    {
+      "outcome": "bit0",
+      "estimator": "greg",
+      "estimate": 0.46574839015531166,
+      "boot_se": 0.0036937787576920645,
+      "ci_lo": 0.45844259668202625,
+      "ci_hi": 0.472200704260325,
+      "n": 781824
+    },
+    {
+      "outcome": "bit0",
+      "estimator": "tmle",
+      "estimate": 0.47421167756001015,
+      "boot_se": 0.002277078521695915,
+      "ci_lo": 0.4691422468216164,
+      "ci_hi": 0.4782947953689381,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit0",
+      "estimator": "unweighted",
+      "estimate": 0.4996482584315652,
+      "boot_se": 0.0005334444997861363,
+      "ci_lo": 0.4986744413246036,
+      "ci_hi": 0.5008264085035601,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit0",
+      "estimator": "ipw_cell",
+      "estimate": 0.4949893323793834,
+      "boot_se": 0.003937005291592179,
+      "ci_lo": 0.4864013898636265,
+      "ci_hi": 0.5015253221974795,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit0",
+      "estimator": "entropy_balance",
+      "estimate": 0.4999554495799392,
+      "boot_se": 0.0009015468465641701,
+      "ci_lo": 0.4981985363999233,
+      "ci_hi": 0.501540433699734,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit0",
+      "estimator": "greg",
+      "estimate": 0.4997202148863596,
+      "boot_se": 0.0004688826692275933,
+      "ci_lo": 0.4988824037623002,
+      "ci_hi": 0.5007178982843858,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit7",
+      "estimator": "unweighted",
+      "estimate": 0.49972372298624756,
+      "boot_se": 0.0006992595503877073,
+      "ci_lo": 0.4983491195064891,
+      "ci_hi": 0.5010301698088228,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit7",
+      "estimator": "ipw_cell",
+      "estimate": 0.5005520682442439,
+      "boot_se": 0.004264488010990706,
+      "ci_lo": 0.49199358452596675,
+      "ci_hi": 0.5088039425667438,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit7",
+      "estimator": "entropy_balance",
+      "estimate": 0.5001541371353823,
+      "boot_se": 0.0010166070894085813,
+      "ci_lo": 0.49823865650988963,
+      "ci_hi": 0.5023212452143431,
+      "n": 781824
+    },
+    {
+      "outcome": "prev_bit7",
+      "estimator": "greg",
+      "estimate": 0.5000442873669778,
+      "boot_se": 0.0006444202311965032,
+      "ci_lo": 0.49872346079447527,
+      "ci_hi": 0.5013153782790682,
+      "n": 781824
+    }
+  ],
+  "balance": [
+    {
+      "weight": "unweighted",
+      "version_rolling": 0.20427871234446626,
+      "log2_difficulty": 31.505328993227227,
+      "hour": 11.525304927963326,
+      "n_eff": 781824.0,
+      "max_weight": 1.0
+    },
+    {
+      "weight": "ipw_cell",
+      "version_rolling": 0.25938129545556576,
+      "log2_difficulty": 37.7717562440966,
+      "hour": 11.524642131148095,
+      "n_eff": 11666.881075027584,
+      "max_weight": 4030.020618556701
+    },
+    {
+      "weight": "entropy_balance",
+      "version_rolling": 0.2593816591567999,
+      "log2_difficulty": 37.655888320131595,
+      "hour": 11.543516047731917,
+      "n_eff": 241852.04648055905,
+      "max_weight": 38.571128362451375
+    },
+    {
+      "weight": "target",
+      "version_rolling": 0.25938129545556576,
+      "log2_difficulty": 37.7717562440966,
+      "hour": 11.524642131148095,
+      "n_eff": NaN,
+      "max_weight": NaN
+    }
+  ],
+  "negative_controls": [
+    {
+      "control": "bit0",
+      "estimator": "unweighted",
+      "estimate": 0.47398007735756387,
+      "ci_lo": 0.46529198410380757,
+      "ci_hi": 0.4800873776267673,
+      "null": 0.5,
+      "covers_null": false
+    },
+    {
+      "control": "bit0",
+      "estimator": "ipw_cell",
+      "estimate": 0.4742116775600103,
+      "ci_lo": 0.46347045376421564,
+      "ci_hi": 0.48532553686400376,
+      "null": 0.5,
+      "covers_null": false
+    },
+    {
+      "control": "bit0",
+      "estimator": "entropy_balance",
+      "estimate": 0.46681135780024735,
+      "ci_lo": 0.4579472122711997,
+      "ci_hi": 0.4746768602996122,
+      "null": 0.5,
+      "covers_null": false
+    },
+    {
+      "control": "prev_bit0",
+      "estimator": "unweighted",
+      "estimate": 0.4996482584315652,
+      "ci_lo": 0.4986744413246036,
+      "ci_hi": 0.5008264085035601,
+      "null": 0.5,
+      "covers_null": true
+    },
+    {
+      "control": "prev_bit0",
+      "estimator": "ipw_cell",
+      "estimate": 0.4949893323793834,
+      "ci_lo": 0.4864013898636265,
+      "ci_hi": 0.5015253221974795,
+      "null": 0.5,
+      "covers_null": true
+    },
+    {
+      "control": "prev_bit0",
+      "estimator": "entropy_balance",
+      "estimate": 0.4999554495799392,
+      "ci_lo": 0.4981985363999233,
+      "ci_hi": 0.501540433699734,
+      "null": 0.5,
+      "covers_null": true
+    },
+    {
+      "control": "prev_bit7",
+      "estimator": "unweighted",
+      "estimate": 0.49972372298624756,
+      "ci_lo": 0.4983491195064891,
+      "ci_hi": 0.5010301698088228,
+      "null": 0.5,
+      "covers_null": true
+    },
+    {
+      "control": "prev_bit7",
+      "estimator": "ipw_cell",
+      "estimate": 0.5005520682442439,
+      "ci_lo": 0.49199358452596675,
+      "ci_hi": 0.5088039425667438,
+      "null": 0.5,
+      "covers_null": true
+    },
+    {
+      "control": "prev_bit7",
+      "estimator": "entropy_balance",
+      "estimate": 0.5001541371353823,
+      "ci_lo": 0.49823865650988963,
+      "ci_hi": 0.5023212452143431,
+      "null": 0.5,
+      "covers_null": true
+    }
+  ],
+  "e_values": [
+    {
+      "outcome": "bit7",
+      "estimator": "unweighted",
+      "null": 0.5,
+      "estimate": 0.42011501309757693,
+      "risk_ratio": 0.8402300261951539,
+      "e_value": 1.6658680601742204
+    },
+    {
+      "outcome": "bit7",
+      "estimator": "ipw_cell",
+      "null": 0.5,
+      "estimate": 0.42656228934755835,
+      "risk_ratio": 0.8531245786951167,
+      "e_value": 1.6213848799107706
+    },
+    {
+      "outcome": "bit7",
+      "estimator": "entropy_balance",
+      "null": 0.5,
+      "estimate": 0.4365305891167469,
+      "risk_ratio": 0.8730611782334938,
+      "e_value": 1.5534819116540253
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "unweighted",
+      "null": 0.00390625,
+      "estimate": 0.007729361083824492,
+      "risk_ratio": 1.97871643745907,
+      "e_value": 3.370335028313491
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "ipw_cell",
+      "null": 0.00390625,
+      "estimate": 0.0054027905365658605,
+      "risk_ratio": 1.3831143773608603,
+      "e_value": 2.1110505033372124
+    },
+    {
+      "outcome": "low8_zero",
+      "estimator": "entropy_balance",
+      "null": 0.00390625,
+      "estimate": 0.005924275060418508,
+      "risk_ratio": 1.5166144154671382,
+      "e_value": 2.401772519839228
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "unweighted",
+      "null": 0.03125,
+      "estimate": 0.05151798870333988,
+      "risk_ratio": 1.6485756385068762,
+      "e_value": 2.68260948581144
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "ipw_cell",
+      "null": 0.03125,
+      "estimate": 0.0395838949620301,
+      "risk_ratio": 1.2666846387849633,
+      "e_value": 1.8478948721333013
+    },
+    {
+      "outcome": "low8_lt8",
+      "estimator": "entropy_balance",
+      "null": 0.03125,
+      "estimate": 0.03949379430794225,
+      "risk_ratio": 1.263801417854152,
+      "e_value": 1.841203016324413
+    }
+  ],
+  "jackknife_plus": [
+    {
+      "outcome": "bit7",
+      "theta": 0.42656228934755325,
+      "jk_lo": 0.4253173040352623,
+      "jk_hi": 0.4270970786046622
+    },
+    {
+      "outcome": "low8_zero",
+      "theta": 0.005402790536565815,
+      "jk_lo": 0.005374796803215734,
+      "jk_hi": 0.005453700188250152
+    },
+    {
+      "outcome": "version_rolling",
+      "theta": 0.2593812954555661,
+      "jk_lo": 0.2580373509195267,
+      "jk_hi": 0.26265193026159667
+    }
+  ],
+  "cbps": [
+    {
+      "outcome": "bit7",
+      "ate": 0.43017401566858016,
+      "se": 0.007293890669480526,
+      "ci_lo": 0.41587798995639835,
+      "ci_hi": 0.44447004138076196,
+      "e_min": 0.0001,
+      "e_max": 0.9421821322553305,
+      "smd_max": 0.787800565986961,
+      "overlap_ok": false
+    },
+    {
+      "outcome": "low8_zero",
+      "ate": 0.006877836255358523,
+      "se": 0.00022318173444675835,
+      "ci_lo": 0.006440400055842877,
+      "ci_hi": 0.00731527245487417,
+      "e_min": 0.0001,
+      "e_max": 0.9421821322553305,
+      "smd_max": 0.787800565986961,
+      "overlap_ok": false
+    },
+    {
+      "outcome": "bit0",
+      "ate": 0.4730039926461907,
+      "se": 0.007694604135601242,
+      "ci_lo": 0.45792256854041224,
+      "ci_hi": 0.48808541675196915,
+      "e_min": 0.0001,
+      "e_max": 0.9421821322553305,
+      "smd_max": 0.787800565986961,
+      "overlap_ok": false
+    },
+    {
+      "outcome": "prev_bit0",
+      "ate": 0.48624021907059345,
+      "se": 0.007361252814204461,
+      "ci_lo": 0.4718121635547527,
+      "ci_hi": 0.5006682745864341,
+      "e_min": 0.0001,
+      "e_max": 0.9421821322553305,
+      "smd_max": 0.787800565986961,
+      "overlap_ok": false
+    }
+  ],
+  "pc_skeleton_edges": [
+    {
+      "var1": "year_bin",
+      "var2": "pool_top",
+      "p_marginal": 0.0
+    },
+    {
+      "var1": "year_bin",
+      "var2": "diff_bin",
+      "p_marginal": 0.0
+    },
+    {
+      "var1": "year_bin",
+      "var2": "version",
+      "p_marginal": 0.0
+    },
+    {
+      "var1": "year_bin",
+      "var2": "bit7",
+      "p_marginal": 3.5732586828854775e-87
+    },
+    {
+      "var1": "pool_top",
+      "var2": "diff_bin",
+      "p_marginal": 0.0
+    },
+    {
+      "var1": "pool_top",
+      "var2": "version",
+      "p_marginal": 3.462723951046615e-176
+    },
+    {
+      "var1": "pool_top",
+      "var2": "bit7",
+      "p_marginal": 9.234385671098655e-21
+    },
+    {
+      "var1": "diff_bin",
+      "var2": "version",
+      "p_marginal": 0.0
+    },
+    {
+      "var1": "diff_bin",
+      "var2": "bit7",
+      "p_marginal": 6.081892182652811e-75
+    },
+    {
+      "var1": "version",
+      "var2": "bit7",
+      "p_marginal": 2.3410669366091452e-32
+    },
+    {
+      "var1": "bit7",
+      "var2": "low8_zero",
+      "p_marginal": 2.0016374744981296e-76
+    }
+  ],
+  "lowbyte_retest": [
+    {
+      "weight": "unweighted",
+      "chi2": 43746.87164374591,
+      "df": 255,
+      "p_value": 0.0,
+      "n_eff": 781824.0
+    },
+    {
+      "weight": "ipw_cell",
+      "chi2": 708.89801348222,
+      "df": 255,
+      "p_value": 2.2251363709235086e-44,
+      "n_eff": 11666.881075027584
+    },
+    {
+      "weight": "entropy_balance",
+      "chi2": 8977.186559802474,
+      "df": 255,
+      "p_value": 0.0,
+      "n_eff": 241852.04648055905
+    }
+  ],
+  "era_2010": [
+    {
+      "weight": "unweighted",
+      "bit7_2010": 0.3843786808009423,
+      "bit7_other": 0.42351492637665566,
+      "diff": -0.03913624557571338
+    },
+    {
+      "weight": "ipw_cell",
+      "bit7_2010": 0.3843786808009423,
+      "bit7_other": 0.42678085726748904,
+      "diff": -0.04240217646654676
+    },
+    {
+      "weight": "entropy_balance",
+      "bit7_2010": 0.3843582742801791,
+      "bit7_other": 0.43680099084175916,
+      "diff": -0.05244271656158006
+    }
+  ]
+}

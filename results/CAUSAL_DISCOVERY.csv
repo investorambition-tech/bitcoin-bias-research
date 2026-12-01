@@ -1,0 +1,12 @@
+var1,var2,p_marginal
+year_bin,pool_top,0.0
+year_bin,diff_bin,0.0
+year_bin,version,0.0
+year_bin,bit7,3.5732586828854775e-87
+pool_top,diff_bin,0.0
+pool_top,version,3.462723951046615e-176
+pool_top,bit7,9.234385671098655e-21
+diff_bin,version,0.0
+diff_bin,bit7,6.081892182652811e-75
+version,bit7,2.3410669366091452e-32
+bit7,low8_zero,2.0016374744981296e-76

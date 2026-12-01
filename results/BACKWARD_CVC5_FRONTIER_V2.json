@@ -1,0 +1,120 @@
+[
+  {
+    "rounds": 16,
+    "bits": 8,
+    "status": "sat",
+    "seconds": 3.365910599997733,
+    "nonce": 1962923694,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 20,
+    "bits": 8,
+    "status": "sat",
+    "seconds": 59.114910800009966,
+    "nonce": 804253613,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 22,
+    "bits": 8,
+    "status": "sat",
+    "seconds": 33.508268299978226,
+    "nonce": 4270055046,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 24,
+    "bits": 8,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.057457000017166,
+    "header_height": 446033
+  },
+  {
+    "rounds": 8,
+    "bits": 12,
+    "status": "sat",
+    "seconds": 14.567191099980846,
+    "nonce": 4211056505,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 10,
+    "bits": 12,
+    "status": "sat",
+    "seconds": 39.647344500001054,
+    "nonce": 2567065426,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 11,
+    "bits": 12,
+    "status": "sat",
+    "seconds": 58.679991199984215,
+    "nonce": 4170378933,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 12,
+    "bits": 12,
+    "status": "sat",
+    "seconds": 48.398245199990924,
+    "nonce": 2308770407,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 4,
+    "bits": 16,
+    "status": "sat",
+    "seconds": 19.3645176999853,
+    "nonce": 4226785261,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 5,
+    "bits": 16,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 59.99967109999852,
+    "header_height": 446033
+  },
+  {
+    "rounds": 6,
+    "bits": 16,
+    "status": "sat",
+    "seconds": 16.30694440001389,
+    "nonce": 1085113004,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 4,
+    "bits": 20,
+    "status": "sat",
+    "seconds": 23.552289700019173,
+    "nonce": 1720376103,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 5,
+    "bits": 20,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.003062700037844,
+    "header_height": 446033
+  },
+  {
+    "rounds": 4,
+    "bits": 24,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.001124100002926,
+    "header_height": 446033
+  }
+]

@@ -1,0 +1,49 @@
+[
+  {
+    "height": 536870912,
+    "rounds": 4,
+    "bits": 16,
+    "status": "sat",
+    "seconds": 6.646612799988361,
+    "timeout_ms": 60000,
+    "nonce": 644716099,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "height": 536870912,
+    "rounds": 6,
+    "bits": 16,
+    "status": "unknown",
+    "seconds": 60.04481619998114,
+    "timeout_ms": 60000,
+    "header_height": 446033
+  },
+  {
+    "height": 536870912,
+    "rounds": 8,
+    "bits": 16,
+    "status": "unknown",
+    "seconds": 60.07227969999076,
+    "timeout_ms": 60000,
+    "header_height": 446033
+  },
+  {
+    "height": 536870912,
+    "rounds": 12,
+    "bits": 16,
+    "status": "unknown",
+    "seconds": 60.21585710000363,
+    "timeout_ms": 60000,
+    "header_height": 446033
+  },
+  {
+    "height": 536870912,
+    "rounds": 16,
+    "bits": 16,
+    "status": "unknown",
+    "seconds": 67.17146959999809,
+    "timeout_ms": 60000,
+    "header_height": 446033
+  }
+]

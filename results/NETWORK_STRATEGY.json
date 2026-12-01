@@ -1,0 +1,19 @@
+{
+  "years": [
+    2009,
+    2023
+  ],
+  "same_pool_pairs": {
+    "observed": 80059,
+    "expected": 72330.48576517955,
+    "min_p": 1.835211397825192e-146
+  },
+  "pool_transition_min_p": 0.0,
+  "pool_interval_min_p": 2.928605896502852e-107,
+  "version_rolling_2023": 0.907737348389795,
+  "limitations": [
+    "Main-chain only; no orphan/uncle data.",
+    "No pool hashrate; shares are block-count proxies.",
+    "No live stratum/network latency."
+  ]
+}

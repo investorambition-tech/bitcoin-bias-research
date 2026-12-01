@@ -1,0 +1,141 @@
+# Reverse Learning Study — Bitcoin Nonce Bias Analysis
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
+> **Comprehensive study: Does SHA-256d have a detectable bias that could reduce mining attempts?**
+> **Answer: No. 16.53 trillion hashes, 1,643 exhaustive 2³² sweeps, 25 experiments.**
+
+---
+
+## Quick Start
+
+```bash
+# 1. Create virtual environment
+python -m venv .venv
+.venv\Scripts\activate  # Windows
+# source .venv/bin/activate  # Linux/Mac
+
+# 2. Install dependencies
+pip install -r requirements.txt
+
+# 3. Run the full pipeline
+powershell -File run_all.ps1
+```
+
+> **Note:** Data files (`*.parquet`) are not included due to size. Run `01_build_frame.py` first to generate them from Bitcoin block data. See `run_all.ps1` for the full pipeline.
+
+---
+
+## What This Study Does
+
+This study investigates whether SHA-256d (used in Bitcoin mining) has a detectable bias that could reduce the number of mining attempts needed to find a valid block.
+
+### Key Question
+Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce values, header fields, or hash outputs?
+
+### Answer
+**No.** After 16.53 trillion hashes across 1,643 exhaustive 2³² sweeps, no detectable SHA-256d bias exists at the tested scale (8–32 bits). All observed nonce patterns are **behavioral** (scan-policy artifacts), not cryptographic biases.
+
+---
+
+## Study Structure
+
+```
+REVERSE_LEARNING_STUDY/
+├── src/                    # 40+ analysis scripts
+├── results/                # CSV/JSON outputs (parquet files excluded)
+├── REPORTS/                # 8 detailed reports
+├── PREREGISTRATION.md      # Pre-registered hypotheses
+├── FINAL_STATUS.md         # Final status summary
+├── DATA_MANIFEST.md        # SHA256 manifest
+├── run_all.ps1             # Full reproduction script
+└── requirements.txt        # Python dependencies
+```
+
+---
+
+## Key Results
+
+| Question | Result | Evidence |
+|---|---|---|
+| 100× template density? | **No** | Max 4 wins vs 1 expected (Holm 1.0) |
+| 24-bit mean deviation? | **No** | 255,580/256,000 = 0.9984 (p=0.406) |
+| Header bias? | **No** | p=0.954/0.367 |
+| Neural distinguisher? | r=4 perfect; r=5 0.64–0.84; r=6–8 ~0.57 | reduced-round only |
+| RNG weakness? | **No** | 78 duplicates vs 71 expected |
+| Network advantage? | **No** | streakiness only |
+| Comprehensive cleaning? | **No shortcut** | bit7 0.420→0.437 (CI < 0.5) |
+| Forensics (change-points)? | **83 CPs** across 29 pools | publishable |
+
+---
+
+## Reports
+
+| Report | Content |
+|---|---|
+| `REPORTS/PAPER_REVERSE_LEARNING.md` | Full scientific paper |
+| `REPORTS/COMPREHENSIVE_CLEANING_REPORT.md` | Causal cleaning + re-tests |
+| `REPORTS/CROSSDISCIPLINARY_LIGHT_REPORT.md` | Seismology + fractional + physics + decision framework |
+| `REPORTS/FORENSICS_REPORT.md` | Pool forensics + change-points |
+| `REPORTS/GITHUB_COMPARISON_REPORT.md` | Comparison with GitHub studies |
+| `REPORTS/DIFFUSION_BOUNDARY_REPORT.md` | H-A: ANF/linear/differential/SMT |
+| `REPORTS/SOLVER_DENSITY_BRIDGE.md` | H-B: solver time vs density |
+| `REPORTS/CROSSCHAIN_BCH_REPORT.md` | H-C: BCH replication |
+
+---
+
+## Methods
+
+1. **Exact enumeration**: 1,643 templates × 2³² nonces (16.53T hashes)
+2. **SMT solvers**: cvc5 (22@8-bit, 12@12-bit, 6@16-bit) + z3
+3. **Neural distinguishers**: MLP (sklearn) on reduced-round SHA-256d
+4. **Causal cleaning**: IPW, Entropy Balancing, GREG, TMLE, CBPS
+5. **Cross-disciplinary**: seismology (ETAS/Omori), fractional (Hurst/MF-DFA), physics (RMT/EVT)
+6. **Forensics**: change-point detection, population fingerprinting, network health
+
+---
+
+## The "Light" (Research Opportunity)
+
+Since no hash-level shortcut exists, the research opportunity is in **forensics**:
+
+1. **Change-point detection** — 83 CPs across 29 pools (firmware changes)
+2. **Population fingerprinting** — stable pool fingerprints (CV ≈ 0.06)
+3. **Network health monitoring** — nonce entropy shifts, pool takeovers
+
+**Per-block attribution is NOT feasible** (1.10× lift, not useful).
+
+---
+
+## Requirements
+
+- Python 3.10+
+- numpy, pandas, scipy, scikit-learn, statsmodels, networkx, pywt, ruptures
+- See `requirements.txt` for full list
+- ~5 hours for full pipeline (GPU recommended for exact sweeps)
+
+---
+
+## License
+
+MIT License — see [LICENSE](LICENSE)
+
+---
+
+## Citation
+
+If you use this work, please cite:
+
+```
+Reverse Learning Study: Bitcoin Nonce Bias Analysis (2026)
+https://github.com/[your-username]/bitcoin-bias-research
+```
+
+---
+
+## Acknowledgments
+
+- Data: Bitcoin blockchain (2009–2023), 781,824 blocks
+- Tools: Python, numpy, scipy, scikit-learn, statsmodels, cvc5, z3
+- Cross-chain: Bitcoin Cash (BCH) via Blockchair API
+- Related work: SensePost (2017), Farside/BitMEX (2019), Coin Metrics (2019-2020), nbertol (2020), bfl-asic (2023), prof-faustus (2026)

@@ -1,0 +1,35 @@
+{
+  "rows": 781824,
+  "years": [
+    2009,
+    2023
+  ],
+  "nonce_duplicate_groups": 78,
+  "nonce_duplicate_extra_blocks": 78,
+  "nonce_expected_collisions_uniform": 71.15863090753555,
+  "nonce_duplicate_groups_same_pool_year": 0,
+  "nonce_duplicate_groups_same_year": 2,
+  "nonce_zero": 0,
+  "nonce_max": 0,
+  "nonce_lt_2p16": 40,
+  "nonce_lt_2p20": 696,
+  "sequential": {
+    "n_pairs": 781823,
+    "delta_plus1": 0.0,
+    "delta_minus1": 0.0,
+    "delta_abs_le_16": 0.0,
+    "delta_zero": 0.0,
+    "same_pool_pairs": 39317,
+    "same_pool_plus1": 0.0,
+    "same_pool_abs_le_16": 0.0
+  },
+  "timestamp": {
+    "backwards": 14506,
+    "duplicates": 318,
+    "lt_10s": 20777,
+    "gt_3600s": 2091,
+    "max_forward": 463160,
+    "min_backward": -7125
+  },
+  "side_channel": "not executable without ASIC/lab power or timing traces"
+}

@@ -1,0 +1,22 @@
+# Core Python dependencies (versions used in the study)
+
+numpy>=2.4.6
+pandas>=3.1.1
+scipy>=1.17.1
+numba>=0.68.1
+scikit-learn>=1.9.1
+statsmodels>=0.15.0
+pyarrow>=26.0.1
+duckdb>=2.0.1
+polars>=2.1.0
+
+# Symbolic / solver stack (used in earlier phases and the reduced-round pilot)
+z3-solver>=5.4.1.0
+cvc5>=1.4.2
+sympy>=1.14.0
+gmpy2>=2.3.2
+python-flint>=0.9.0
+python-sat>=1.9.dev25
+
+# Tests
+pytest>=9.2.0

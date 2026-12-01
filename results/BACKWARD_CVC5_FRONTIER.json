@@ -1,0 +1,75 @@
+[
+  {
+    "rounds": 5,
+    "bits": 20,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.000430800020695,
+    "header_height": 446033
+  },
+  {
+    "rounds": 5,
+    "bits": 24,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.00598080002237,
+    "header_height": 446033
+  },
+  {
+    "rounds": 6,
+    "bits": 8,
+    "status": "sat",
+    "seconds": 2.664291199995205,
+    "nonce": 3396741804,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 6,
+    "bits": 12,
+    "status": "sat",
+    "seconds": 6.370446200016886,
+    "nonce": 1736247093,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 6,
+    "bits": 16,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.008805399993435,
+    "header_height": 446033
+  },
+  {
+    "rounds": 6,
+    "bits": 20,
+    "status": "unknown (TIMEOUT)",
+    "seconds": 60.00103719998151,
+    "header_height": 446033
+  },
+  {
+    "rounds": 7,
+    "bits": 8,
+    "status": "sat",
+    "seconds": 1.3301580000552349,
+    "nonce": 4294967229,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 7,
+    "bits": 12,
+    "status": "sat",
+    "seconds": 38.28481450001709,
+    "nonce": 1206809185,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 8,
+    "bits": 8,
+    "status": "sat",
+    "seconds": 9.255796100012958,
+    "nonce": 3771230271,
+    "verified": true,
+    "header_height": 446033
+  }
+]

@@ -1,0 +1,29 @@
+[
+  {
+    "rounds": 4,
+    "bits": 16,
+    "status": "sat",
+    "seconds": 19.858652500028256,
+    "nonce": 4226785261,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 5,
+    "bits": 16,
+    "status": "sat",
+    "seconds": 4.730409100011457,
+    "nonce": 2550122471,
+    "verified": true,
+    "header_height": 446033
+  },
+  {
+    "rounds": 6,
+    "bits": 16,
+    "status": "sat",
+    "seconds": 56.01451199996518,
+    "nonce": 2153199312,
+    "verified": true,
+    "header_height": 446033
+  }
+]

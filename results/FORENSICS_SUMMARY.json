@@ -1,0 +1,98 @@
+{
+  "n_train": 716599,
+  "n_test": 65225,
+  "n_classes": 16,
+  "baseline_accuracy": 0.2421770793407436,
+  "accuracy": 0.06831736297431966,
+  "macro_f1": 0.01830774925922108,
+  "lift_over_baseline": 0.28209673335021523,
+  "random_split_accuracy": 0.31409842356025963,
+  "random_split_baseline": 0.28535797652927447,
+  "random_split_lift": 1.100717167189601,
+  "top_features": [
+    {
+      "feature": "version_rolling",
+      "importance_mean": 0.0019799999999999957,
+      "importance_std": 0.0003234810659064919
+    },
+    {
+      "feature": "nonce_lower_half",
+      "importance_mean": 0.00015999999999999625,
+      "importance_std": 0.00020000000000000158
+    },
+    {
+      "feature": "nonce_trailing_zeros",
+      "importance_mean": 9.599999999999609e-05,
+      "importance_std": 0.00015869467539901845
+    },
+    {
+      "feature": "nonce_small_20",
+      "importance_mean": 1.5999999999996574e-05,
+      "importance_std": 1.4966629547094413e-05
+    },
+    {
+      "feature": "bit7",
+      "importance_mean": 1.1999999999995348e-05,
+      "importance_std": 0.00012749901960407313
+    },
+    {
+      "feature": "low8_zero",
+      "importance_mean": -3.60000000000027e-05,
+      "importance_std": 2.6532998322845882e-05
+    },
+    {
+      "feature": "low8_lt8",
+      "importance_mean": -7.200000000000262e-05,
+      "importance_std": 7.222188034107266e-05
+    },
+    {
+      "feature": "nonce_popcount",
+      "importance_mean": -0.00011600000000000499,
+      "importance_std": 0.00017083325203249897
+    }
+  ],
+  "n_change_points": 83,
+  "n_pools_with_cp": 29,
+  "top5_stable_pools": [
+    {
+      "pool_clean": "braiinspool",
+      "bit7_mean": 0.4367255923828641,
+      "bit7_cv": 0.2036018678776776,
+      "low8_zero_mean": 0.005683199538981045,
+      "low8_zero_cv": 0.883906219436847,
+      "n_months": 135
+    },
+    {
+      "pool_clean": "unknown",
+      "bit7_mean": 0.4164786436495727,
+      "bit7_cv": 0.2303408103433348,
+      "low8_zero_mean": 0.008204463417075796,
+      "low8_zero_cv": 0.8669981463885362,
+      "n_months": 131
+    },
+    {
+      "pool_clean": "f2pool",
+      "bit7_mean": 0.43546534146004584,
+      "bit7_cv": 0.15668996954409226,
+      "low8_zero_mean": 0.005384864138594909,
+      "low8_zero_cv": 0.6149992655218383,
+      "n_months": 118
+    },
+    {
+      "pool_clean": "antpool",
+      "bit7_mean": 0.4087156438670476,
+      "bit7_cv": 0.23045677621222807,
+      "low8_zero_mean": 0.005782088216191391,
+      "low8_zero_cv": 0.5106122538908778,
+      "n_months": 106
+    },
+    {
+      "pool_clean": "viabtc",
+      "bit7_mean": 0.4339387667027098,
+      "bit7_cv": 0.11158386263445952,
+      "low8_zero_mean": 0.005334933732918506,
+      "low8_zero_cv": 0.686738073095265,
+      "n_months": 81
+    }
+  ]
+}

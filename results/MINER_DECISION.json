@@ -1,0 +1,52 @@
+{
+  "network_difficulty_latest": 43551722213590.37,
+  "network_hashrate_Hps": 3.1175537098641224e+20,
+  "miner_hashrate_Hps": 1000000000000.0,
+  "miner_network_share": 3.207643213446304e-09,
+  "solo_sec_per_block": 187053222591.84735,
+  "solo_blocks_per_year": 0.00016870920245442178,
+  "solo_days_to_first_block": 2164967.8540723072,
+  "solo_prob_at_least_one_block_1yr": 0.0001686949718572306,
+  "solo_prob_at_least_one_block_5yr": 0.0008431903273539154,
+  "solo_prob_at_least_one_block_10yr": 0.0016856696847796782,
+  "solo_ruin_10yr": 0.9983143303152203,
+  "pps_daily_mean_blocks_equiv": 4.619006227362678e-07,
+  "pplns_daily_sd_blocks": 0.0006796327105537633,
+  "solo_daily_sd_blocks": 0.0006796327105537633,
+  "fee_table": [
+    {
+      "fee": 0.0,
+      "daily_blocks_equiv": 4.619006227362678e-07
+    },
+    {
+      "fee": 0.01,
+      "daily_blocks_equiv": 4.572816165089051e-07
+    },
+    {
+      "fee": 0.02,
+      "daily_blocks_equiv": 4.526626102815424e-07
+    },
+    {
+      "fee": 0.03,
+      "daily_blocks_equiv": 4.4804360405417975e-07
+    },
+    {
+      "fee": 0.05,
+      "daily_blocks_equiv": 4.3880559159945437e-07
+    }
+  ],
+  "hhi_pool_share": 0.11363451710443648,
+  "top10_pools": {
+    "unknown": 223101,
+    "f2pool": 76060,
+    "antpool": 71153,
+    "cloverpool": 40795,
+    "braiinspool": 39317,
+    "btcguild": 32935,
+    "viabtc": 30690,
+    "poolin": 27298,
+    "ghashio": 23083,
+    "bitfury": 19513
+  },
+  "n_pools": 138
+}

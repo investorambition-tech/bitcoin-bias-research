@@ -1,0 +1,27 @@
+{
+  "bits": 10,
+  "nonces_per_template": 262144,
+  "train_years": [
+    2013,
+    2018
+  ],
+  "test_years": [
+    2016,
+    2021
+  ],
+  "train_heights": [
+    264845,
+    522079
+  ],
+  "test_heights": [
+    408738,
+    672348
+  ],
+  "best_rule": "low8_165",
+  "best_test_lift": 3.9766990291262134,
+  "best_test_p": 0.0011289386807330614,
+  "perm_p": 0.01,
+  "null_q95": 2.9825242718446603,
+  "null_max": 4.970873786407767,
+  "perms": 100
+}
