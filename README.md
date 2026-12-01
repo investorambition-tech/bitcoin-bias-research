@@ -151,7 +151,11 @@ https://github.com/investorambition-tech/bitcoin-bias-research
 
 ---
 
-## Acknowledgments
+## Companion: Hash Bias Research Framework
+
+Reusable, installable Python library extracted from this study:
+https://github.com/investorambition-tech/hash-bias-research-framework
+(`pip install hashbias`). See `CORRECTIONS.md` for the endianness note.
 
 - Data: Bitcoin blockchain (2009–2023), 781,824 blocks
 - Tools: Python, numpy, scipy, scikit-learn, statsmodels, cvc5, z3
