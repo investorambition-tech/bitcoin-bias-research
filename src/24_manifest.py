@@ -5,8 +5,8 @@ from __future__ import annotations
 import hashlib
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
-STUDY = ROOT
+ROOT = Path(__file__).resolve().parents[2]
+STUDY = ROOT / "REVERSE_LEARNING_STUDY"
 OUT = STUDY / "results"
 DEST = STUDY / "DATA_MANIFEST.md"
 
@@ -62,7 +62,7 @@ def main() -> None:
     for p in files:
         if not p.exists():
             continue
-        lines.append(f"| `{p.relative_to(ROOT)}` | {p.stat().st_size / 1e6:.1f} | `{sha256(p)}` |")
+        lines.append(f"| `{p.relative_to(ROOT).as_posix()}` | {p.stat().st_size / 1e6:.1f} | `{sha256(p)}` |")
     DEST.write_text("\n".join(lines) + "\n", encoding="utf-8")
     print("wrote", DEST, "files", len(lines) - 5)
 
