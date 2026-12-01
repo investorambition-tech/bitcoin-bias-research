@@ -34,7 +34,7 @@ This study investigates whether SHA-256d (used in Bitcoin mining) has a detectab
 Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce values, header fields, or hash outputs?
 
 ### Answer
-**No.** After 16.53 trillion hashes across 1,643 exhaustive 2³² sweeps, no detectable SHA-256d bias exists at the tested scale (8–32 bits). All observed nonce patterns are **behavioral** (scan-policy artifacts), not cryptographic biases.
+**No.** After 16.53 trillion hashes — **7.06T** in 1,643 exhaustive 2³² sweeps plus **9.48T** in a 9,037,056-template density scan — no detectable SHA-256d bias exists at the tested scale (8–32 bits). All observed nonce patterns are **behavioral** (scan-policy artifacts), not cryptographic biases.
 
 ---
 
@@ -86,7 +86,7 @@ REVERSE_LEARNING_STUDY/
 
 ## Methods
 
-1. **Exact enumeration**: 1,643 templates × 2³² nonces (16.53T hashes)
+1. **Exact enumeration**: 1,643 templates × 2³² nonces (7.06T hashes), plus 9,037,056 templates × 2²⁰ samples (9.48T hashes)
 2. **SMT solvers**: cvc5 (22@8-bit, 12@12-bit, 6@16-bit) + z3
 3. **Neural distinguishers**: MLP (sklearn) on reduced-round SHA-256d
 4. **Causal cleaning**: IPW, Entropy Balancing, GREG, TMLE, CBPS
