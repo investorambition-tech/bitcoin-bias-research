@@ -130,7 +130,7 @@ def sweep_kernel(mid, tail, offset, length, out):
     for j in range(tid, length, stride):
         nonce = uint32(offset + uint32(j))
         _hash_one(mid, tail, nonce, s, w)
-        q = s[0]  # first 32 bits of SHA-256d (mining-relevant prefix; H0=0 for the real nonce)
+        q = s[7]  # mining-relevant prefix (H7 = top 32 bits of the LE integer; 0 for the real nonce). Previously s[0] (wrong word) — see CORRECTIONS.md.
         # BITS = (8,12,16,20,24,28,32): q < 2^(32-b)
         if q < uint32(1 << 24):
             cuda.atomic.add(out, 0, 1)
@@ -241,6 +241,7 @@ def main() -> None:
     ap.add_argument("--limit", type=int, default=0)
     ap.add_argument("--year", type=int, default=0)
     ap.add_argument("--exclude-tag", default="")
+    ap.add_argument("--force", action="store_true", help="ignore existing output CSV and re-run all picks")
     args = ap.parse_args()
     if not cuda.is_available():
         sys.exit("CUDA unavailable")
@@ -268,7 +269,7 @@ def main() -> None:
     rows = []
     done = set()
     out_path = OUT / args.tag
-    if out_path.exists():
+    if out_path.exists() and not args.force:
         prior = pd.read_csv(out_path)
         rows = prior.to_dict("records")
         done = {int(x) for x in prior["height"].tolist()}

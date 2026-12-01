@@ -1,0 +1,120 @@
+{
+  "config": {
+    "version": "V5.1",
+    "signature": "302edcd6ef734f907231b5d58a420594c03a63d20def4a14e7e62dde04a9b091",
+    "hours": 7.5,
+    "min_hours": 7.0,
+    "min_templates": 16384,
+    "pilot_hash_s": 317609544.2914434,
+    "planned_batches": 70602,
+    "seed": 20261127,
+    "hashes_per_template": 1048576,
+    "check_templates": 128,
+    "domain": 1,
+    "extension_rule": "Before analysis, extend only on measured active duration below min_hours; never inspect hits.",
+    "active_seconds": 25205.192692602242
+  },
+  "frozen_model": {
+    "training_templates": 2259264,
+    "score_bits": 8,
+    "primary_bits": 20,
+    "primary_fraction": 0.005,
+    "candidate_training_lifts": [
+      [
+        1.0139066334630877,
+        0
+      ],
+      [
+        0.9948855465384131,
+        1
+      ],
+      [
+        0.9627505425414473,
+        2
+      ]
+    ],
+    "note": "Selection uses training only; validation ranking uses discovery counts only."
+  },
+  "primary": {
+    "templates": 6777792,
+    "selected": 33888,
+    "hits": 25292,
+    "total_hits": 5085146,
+    "expected_conditional": 25425.009744766438,
+    "lift_vs_all": 0.994768546950358,
+    "ci95_low": 0.9825761418577186,
+    "ci95_high": 1.0070738969604642,
+    "p": 0.7992927960868721,
+    "bits": 20,
+    "fraction": 0.005,
+    "group": "pooled",
+    "primary": true,
+    "p_adjusted": 0.7992927960868721,
+    "replication_positive": false,
+    "confirmed": false,
+    "target_100x_supported": false
+  },
+  "replications": [
+    {
+      "templates": 3388896,
+      "selected": 16944,
+      "hits": 12632,
+      "total_hits": 2541936,
+      "expected_conditional": 12709.319962607291,
+      "lift_vs_all": 0.9939162785393099,
+      "ci95_low": 0.976700395665076,
+      "ci95_high": 1.011358308946393,
+      "p": 0.7552973761624636,
+      "bits": 20,
+      "fraction": 0.005,
+      "group": "validation_1",
+      "primary": false,
+      "p_adjusted": 1.0
+    },
+    {
+      "templates": 3388896,
+      "selected": 16944,
+      "hits": 12660,
+      "total_hits": 2543210,
+      "expected_conditional": 12715.689782159145,
+      "lift_vs_all": 0.9956203884245997,
+      "ci95_low": 0.9783940602203829,
+      "ci95_high": 1.013072746327034,
+      "p": 0.6909148231753808,
+      "bits": 20,
+      "fraction": 0.005,
+      "group": "validation_2",
+      "primary": false,
+      "p_adjusted": 1.0
+    }
+  ],
+  "cost": {
+    "discovery_hits": 1693652,
+    "selected_validation_hits": 25292,
+    "policy_hashes": 1803408113664,
+    "baseline_expected": 1719864.0,
+    "net_lift_vs_uniform": 0.999465073982594,
+    "excludes_measured_real_ASIC_overheads": true
+  },
+  "synthetic_statistical_controls": {
+    "null": {
+      "replicates": 200,
+      "conditional_total_hits": 5085146,
+      "probability": 0.0049998583609529475,
+      "reject_fraction": 0.04
+    },
+    "positive_100x": {
+      "replicates": 200,
+      "conditional_total_hits": 5085146,
+      "probability": 0.49998583609529473,
+      "reject_fraction": 1.0
+    }
+  },
+  "limitations": [
+    "Synthetic headers only; not evidence at real network difficulty.",
+    "No physical ASIC or wall-clock energy comparison.",
+    "No perturbation experiment; separate future stage.",
+    "Confidence intervals unadjusted; secondary p values Bonferroni adjusted.",
+    "Hash-count policy ignores template generation and actual miner scheduling overhead."
+  ]
+}

@@ -447,6 +447,7 @@ Canhui Wang et al. (IEEE BIGCOM 2020) قدموا قياسًا وتحليلًا �
 - **Population fingerprints مستقرة**: bit7 CV ≈ 0.06 لـ bitfury (69 شهرًا). pools have distinct average nonce patterns.
 - **Per-block attribution ضعيف**: 31.4% vs 28.5% baseline (lift 1.10×) في split عشوائي؛ **6.8% vs 24.2%** في split زمني (فشل).
 - **83 نقطة تغيير (change-points)** عبر 29 مجمّعًا → متسق مع تغييرات firmware/سياسة (ارتباط، لا إثبات سببي).
+- **أعمال سابقة:** Óskarsdóttir & Mallett (2021) رصدوا شذوذات nibble في nonce (Patoshi/Zerononce) في الكتل المبكرة؛ تعدادنا الشامل يؤكد طابعها السلوكي ويقيس كثافتها (low8=0: 1.51×، small20: 310×).
 - **version_rolling هي السمة الأقوى** (importance 0.002).
 
 **"الضوء":** Change-point detection + Population fingerprinting + Network health monitoring. Per-block attribution غير قابل للتطبيق.
@@ -563,6 +564,7 @@ P(nonce) ∝ P(scan order) × P(hash succeeds | nonce)
 11. `timfromhcs/sha256-research-framework` — reproducible SHA-256 research framework, 2026. https://github.com/timfromhcs/sha256-research-framework
 12. W. Stallings. *Cryptography and Network Security: Principles and Practice*.
 13. A. J. Menezes, P. C. van Oorschot, S. A. Vanstone. *Handbook of Applied Cryptography*.
+14. M. Óskarsdóttir, J. Mallett. *Strangely mined bitcoins: Empirical analysis of anomalies in the bitcoin blockchain transaction network*. PLoS ONE 16(9): e0258001, 2021. (prior observation of nonce nibble anomalies: Patoshi/Zerononce)
 
 ---
 

@@ -69,6 +69,8 @@ GROUP BY pool ORDER BY blocks DESC LIMIT 10;
 
 نفس رخصة المستودع: **MIT**. بيانات البيتكوين حقائق عامة غير قابلة للحقوق أصلًا؛ النسب والمجمّعات معلومات عامة.
 
+---
+
 ## 5) التحذير
 
 - `pool` هو **نسب تقديري** (من وسوم عامة)، وليس تعريفًا رسميًا.
@@ -103,3 +105,13 @@ GROUP BY pool ORDER BY blocks DESC LIMIT 10;
 - ملف `.bin` أُعيد بناؤه من الرؤوس وتحقّقنا من تطابقه بايتًا ببايت مع بادئة الملف الأصلي (SHA-256 للبادئة: `63b5c6c9…ed29190`).
 - ملفات الأوزان تحتفظ بالأعمدة اللازمة فقط (`height, BiasWeight, BiasCore6, BiasYear, BiasCompleteSupport, BiasSparseStratum`)؛ القيم نفسها بلا تغيير.
 - الـholdout (2023-03-21 → 2026) **غير مشمول** في أي أصل من أصول الإصدار.
+
+---
+
+## 7) كود مسح كثافة القوالب (9.476T)
+
+- **الكود:** `src/43_template_density.py` (V5, من `sha256d_template_density_v5.py`).
+- **النتائج:** `results/V5_REPORT.md`, `V5_SUMMARY.json`, `V5_TESTS.csv`, `V5_DISPERSION.csv`, `FROZEN_MODEL.json`.
+- **الأصل (100.6 MB):** `V5_COMPLETE.zip` مرفق بالإصدار `v1.0.0` (يحتوي `V5_TEMPLATE_COUNTS.npz`: 9,037,056 قالبًا).
+- **التحقق الذاتي:** `python src/43_template_density.py --self-test` (يتطلب CUDA).
+- **النتائج:** Lift = 0.9948، 95% CI [0.9826, 1.0071]، P = 0.799 — لا edge. 100× غير مدعوم.

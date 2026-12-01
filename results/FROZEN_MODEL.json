@@ -1,0 +1,21 @@
+{
+  "training_templates": 2259264,
+  "score_bits": 8,
+  "primary_bits": 20,
+  "primary_fraction": 0.005,
+  "candidate_training_lifts": [
+    [
+      1.0139066334630877,
+      0
+    ],
+    [
+      0.9948855465384131,
+      1
+    ],
+    [
+      0.9627505425414473,
+      2
+    ]
+  ],
+  "note": "Selection uses training only; validation ranking uses discovery counts only."
+}

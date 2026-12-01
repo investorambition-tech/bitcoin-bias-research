@@ -2,8 +2,13 @@
 """Correct the exact sweep for the known real block nonce.
 
 Every 2^32 sweep includes the block's actual nonce, which is itself a winner
-at every tested threshold (the network target is ~80 bits).  Subtract one from
-each count before comparing with 2^(32-b).
+at every tested threshold (the network target is ~80 bits, so the top 32 bits
+of the LE integer are 0).  Subtract one from each count before comparing
+with 2^(32-b).
+
+NOTE: the threshold is on s[7] (mining-relevant prefix), NOT s[0]. An earlier
+draft of this script used s[0] (wrong word); the published results were
+produced with s[7]. See CORRECTIONS.md.
 """
 from __future__ import annotations
 

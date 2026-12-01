@@ -14,6 +14,9 @@ $py = ".\.venv\Scripts\python.exe"
 & $py src\06_correct_exact.py --input EXACT_SWEEP_CLEAN2.csv --output EXACT_SWEEP_CLEAN2_CORRECTED.csv
 & $py src\03_exact_sweep.py --per-year 67 --limit 1000 --frame clean2_frame.parquet --tag EXACT_SWEEP_1000.csv
 
+# 2b) 2010 replication (500 templates)
+& $py src\03_exact_sweep.py --year 2010 --per-year 500 --limit 500 --frame clean2_frame.parquet --exclude-tag EXACT_SWEEP_1000.csv --tag EXACT_SWEEP_2010_500.csv
+
 # 3) Density scans (CPU/GPU)
 & $py src\04_class_density.py --frame clean2_frame.parquet --headers 8
 & $py src\05_bit_density.py --frame clean2_frame.parquet --headers 4

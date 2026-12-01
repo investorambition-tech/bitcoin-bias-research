@@ -50,7 +50,7 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 
 ```
 .                         # repository root
-├── src/                    # 43 analysis scripts
+├── src/                    # 44 analysis scripts (incl. V5 template-density scan)
 ├── results/                # CSV/JSON outputs (parquet files excluded)
 ├── REPORTS/                # 15 reports (8 main + supporting notes)
 ├── PREREGISTRATION.md      # Pre-registered hypotheses
