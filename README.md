@@ -42,9 +42,9 @@ Can a miner find blocks with **fewer attempts** by exploiting patterns in nonce 
 
 ```
 REVERSE_LEARNING_STUDY/
-├── src/                    # 40+ analysis scripts
+├── src/                    # 43 analysis scripts
 ├── results/                # CSV/JSON outputs (parquet files excluded)
-├── REPORTS/                # 8 detailed reports
+├── REPORTS/                # 15 reports (8 main + supporting notes)
 ├── PREREGISTRATION.md      # Pre-registered hypotheses
 ├── FINAL_STATUS.md         # Final status summary
 ├── DATA_MANIFEST.md        # SHA256 manifest

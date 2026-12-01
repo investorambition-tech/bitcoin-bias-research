@@ -9,6 +9,11 @@ statsmodels>=0.15.0
 pyarrow>=26.0.1
 duckdb>=2.0.1
 polars>=2.1.0
+requests>=2.32.0
+
+# Cross-disciplinary / forensics (scripts 38-41)
+PyWavelets>=1.8.0
+ruptures>=1.1.10
 
 # Symbolic / solver stack (used in earlier phases and the reduced-round pilot)
 z3-solver>=5.4.1.0

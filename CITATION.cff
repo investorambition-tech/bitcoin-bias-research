@@ -10,7 +10,7 @@ abstract: >-
   observed patterns are scan-policy artifacts, not cryptographic weaknesses.
 type: software
 authors:
-  - family-names: "ALSHAHEEN"
+  - name: "ALSHAHEEN"
     alias: "investorambition-tech"
     website: "https://github.com/investorambition-tech"
 repository-code: "https://github.com/investorambition-tech/bitcoin-bias-research"
